@@ -220,6 +220,10 @@ contract DotbullwarzLeaderboard {
         return scores2[msg.sender];
     }
 
+    function getSize() external view returns (uint256){
+        return MAX_ENTRIES;
+    }
+
     function _bytes32ToHex(bytes32 b) internal pure returns (string memory) {
         bytes memory alphabet = "0123456789abcdef";
         bytes memory str = new bytes(64);
